@@ -6,7 +6,7 @@ function FrequentQuestion() {
 
   const questions = [
     {
-      question: "What is a Persian text-to-speech model?",
+      question: "What is a Persian TTS model? (Edited!)",
       answer:
         "A Persian text-to-speech model converts written Persian text into spoken words using artificial intelligence.",
     },
